@@ -1,5 +1,3 @@
-# Computing-Wang-s-modular-parametrization-polynomials-by-two-cusp-interpolation
-Code, exact polynomial data, certificates, and benchmark records accompanying “Computing Wang’s modular parametrization polynomials by two-cusp interpolation.
 # Computing Wang's modular parametrization polynomials by two-cusp interpolation
 
 Supplementary materials for the manuscript by RunMin Ding and SanMin Wang.
